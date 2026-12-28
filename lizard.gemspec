@@ -31,5 +31,5 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "simplecov", "~> 1.3.0"
   spec.add_development_dependency "webmock", "~> 3.0"
   spec.add_development_dependency "json_schemer", "~> 2.0"
-  spec.add_development_dependency "mocha", "~> 3.0"
+  spec.add_development_dependency "mocha", "~> 4.0"
 end
